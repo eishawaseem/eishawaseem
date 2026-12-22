@@ -1,7 +1,10 @@
 
 <div align="center">
-  <img src="./assets/hero-banner.png" width="100%" alt="Eisha Waseem - AI Automation Engineer" />
+  <img src="./hero-banner.png" width="100%" alt="Eisha Waseem - AI Automation Engineer" />
 </div>
+
+<br/>
+
 
 <br/>
 
