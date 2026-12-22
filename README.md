@@ -1,40 +1,18 @@
 
-# Hi, I'm Eisha Waseem 👋
+<div align="center">
 
-### Computer Science Graduate | Exploring AI & Automation
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1000&color=91A895&center=true&vCenter=true&width=600&lines=Hello%2C+World!+%F0%9F%91%8B;Exploring+AI+%26+Automation;Learning.+Building.+Experimenting." alt="Typing SVG" />
 
-I'm a Computer Science graduate currently learning and building in the field of AI Automation.
+# Eisha Waseem
 
-I'm interested in exploring how AI, Python, APIs, and intelligent systems can solve real-world problems.
+### Aspiring AI Automation Engineer
 
-### 🌱 Currently Learning
-- Python development
-- AI and LLM integration
-- REST APIs
-- Workflow automation
-- Git and GitHub
+Computer Science graduate exploring the intersection of **Artificial Intelligence, Python and Automation.**
 
-### 🛠️ Technologies & Tools
-- Python
-- Google Gemini API
-- Git & GitHub
-- VS Code
-- JSON
-- REST APIs
+I'm learning by building practical projects, experimenting with APIs, and discovering ways to make technology solve real-world problems.
 
-### 🚀 Projects
-
-**Meeting Notes Automation Tool**
-- Converts meeting notes into structured summaries.
-- Extracts action items and follow-ups.
-- Integrates Google Gemini API.
-- Includes input validation and error handling.
-
-### 🎯 My Current Goal
-To grow as an AI Automation Engineer by learning, experimenting, and building practical projects.
-
-### 📫 Connect With Me
-- LinkedIn: [Eisha Waseem](https://www.linkedin.com/in/eishawaseem/)
+</div>
 
 ---
-*Learning continuously. Building consistently.*
+
+**Currently exploring:** Python · AI & LLMs · APIs · Workflow Automation
