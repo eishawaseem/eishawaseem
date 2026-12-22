@@ -176,7 +176,7 @@ Exploring how language models understand context and generate useful responses.
 
 <br/>
 
-<img src="https://img.shields.io/badge/03-35483B?style=flat-square" alt="03" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=eishawaseem&theme=github-compact&hide_border=true&hide_title=true&bg_color=0D1117&color=A5BDA6&line=91A895&point=D3DFCE&area=true" width="100%" alt="GitHub Activity" />
 
 ## GitHub Activity
 
