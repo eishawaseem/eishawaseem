@@ -34,7 +34,7 @@ I'm interested in exploring how AI, Python, APIs, and intelligent systems can so
 To grow as an AI Automation Engineer by learning, experimenting, and building practical projects.
 
 ### 📫 Connect With Me
-- LinkedIn: [Eisha Waseem](www.linkedin.com/in/eishawaseem)
+- LinkedIn: [Eisha Waseem](https://www.linkedin.com/in/eishawaseem/)
 
 ---
 *Learning continuously. Building consistently.*
