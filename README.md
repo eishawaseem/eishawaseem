@@ -1,40 +1,37 @@
+<!-- ═══════════════════════════════════════════ -->
+<!--                  HERO                       -->
+<!-- ═══════════════════════════════════════════ -->
+
 <div align="center">
 
-  <img src="./hero-banner.png" width="100%" alt="Eisha Waseem — AI Automation Engineer" />
+<img src="./hero-banner.png" width="100%" alt="Eisha Waseem — AI Automation Engineer" />
+
+<br/>
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=2000&color=A5BDA6&center=true&vCenter=true&width=700&height=55&lines=From+curiosity+to+code.;Building+intelligent+workflows.;Automating+the+ordinary.;Creating+with+Python+and+AI." width="85%" alt="Building with Python and AI" />
 
 </div>
 
-<br/>
+<!-- ═══════════════════════════════════════════ -->
+<!--                  ABOUT                      -->
+<!-- ═══════════════════════════════════════════ -->
 
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=1800&color=9DB7A0&center=true&vCenter=true&width=650&height=50&lines=From+curiosity+to+code.;Building+intelligent+workflows.;Exploring+AI+and+automation.;Making+everyday+work+smarter." alt="Building with AI and automation" />
+### Hey, I'm Eisha.
 
-</div>
+A Computer Science graduate fascinated by how intelligent systems  
+can make everyday work a little simpler.
 
-<br/>
-
-<div align="center">
-
-### A little about me.
-
-I'm **Eisha**, a Computer Science graduate with a growing interest in  
-artificial intelligence, automation, and the way technology can simplify everyday work.
-
-I enjoy breaking down complex problems, experimenting with new tools,  
-and turning ideas into practical solutions with **Python and AI.**
-
-Currently exploring **AI agents, intelligent workflows, and LLM-powered applications.**
+I build with **Python, AI and automation**, exploring ways to connect  
+tools, automate repetitive tasks and turn ideas into useful applications.
 
 <br/>
 
-<a href="https://github.com/eishawaseem">
-  <img src="https://img.shields.io/badge/GITHUB-171E1A?style=for-the-badge&logo=github&logoColor=A5BDA6" alt="GitHub" />
-</a>
+<img src="https://img.shields.io/badge/●_CURRENTLY_LEARNING-19231D?style=flat-square&labelColor=19231D&color=19231D" alt="Currently learning" />
 &nbsp;
-<a href="https://www.linkedin.com/in/eishawaseem/">
-  <img src="https://img.shields.io/badge/LINKEDIN-35483B?style=for-the-badge&logoColor=FFFFFF" alt="LinkedIn" />
-</a>
+<img src="https://img.shields.io/badge/AI_AGENTS_·_LLMs_·_WORKFLOWS-293B30?style=flat-square" alt="AI Agents, LLMs and Workflows" />
 
 </div>
 
@@ -42,28 +39,41 @@ Currently exploring **AI agents, intelligent workflows, and LLM-powered applicat
 
 ---
 
-<br/>
+<!-- ═══════════════════════════════════════════ -->
+<!--                TECH STACK                   -->
+<!-- ═══════════════════════════════════════════ -->
 
 <div align="center">
 
-### Stack & Tools
+<br/>
 
-<sub>TECHNOLOGIES I'M WORKING WITH AND EXPLORING</sub>
+<img src="https://img.shields.io/badge/01-35483B?style=flat-square" alt="01" />
+
+## Stack & Tools
+
+<sub>THE TOOLS BEHIND MY WORK</sub>
 
 <br/>
 <br/>
 
-<img src="https://img.shields.io/badge/Python-19231D?style=for-the-badge&logo=python&logoColor=A5BDA6" alt="Python" />
-<img src="https://img.shields.io/badge/Git-19231D?style=for-the-badge&logo=git&logoColor=A5BDA6" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-19231D?style=for-the-badge&logo=github&logoColor=A5BDA6" alt="GitHub" />
-<img src="https://img.shields.io/badge/VS_Code-19231D?style=for-the-badge&logoColor=A5BDA6" alt="VS Code" />
+<img src="https://img.shields.io/badge/Python-19231D?style=for-the-badge&logo=python&logoColor=B0C7AE" alt="Python" />
+&nbsp;
+<img src="https://img.shields.io/badge/Git-19231D?style=for-the-badge&logo=git&logoColor=B0C7AE" alt="Git" />
+&nbsp;
+<img src="https://img.shields.io/badge/GitHub-19231D?style=for-the-badge&logo=github&logoColor=B0C7AE" alt="GitHub" />
+&nbsp;
+<img src="https://img.shields.io/badge/VS_Code-19231D?style=for-the-badge" alt="VS Code" />
 
 <br/>
+<br/>
 
-<img src="https://img.shields.io/badge/OpenAI-19231D?style=for-the-badge&logoColor=A5BDA6" alt="OpenAI" />
-<img src="https://img.shields.io/badge/n8n-19231D?style=for-the-badge&logo=n8n&logoColor=A5BDA6" alt="n8n" />
-<img src="https://img.shields.io/badge/LangChain-19231D?style=for-the-badge&logo=langchain&logoColor=A5BDA6" alt="LangChain" />
-<img src="https://img.shields.io/badge/REST_APIs-19231D?style=for-the-badge&logoColor=A5BDA6" alt="REST APIs" />
+<img src="https://img.shields.io/badge/OpenAI-19231D?style=for-the-badge" alt="OpenAI" />
+&nbsp;
+<img src="https://img.shields.io/badge/n8n-19231D?style=for-the-badge&logo=n8n&logoColor=B0C7AE" alt="n8n" />
+&nbsp;
+<img src="https://img.shields.io/badge/LangChain-19231D?style=for-the-badge&logo=langchain&logoColor=B0C7AE" alt="LangChain" />
+&nbsp;
+<img src="https://img.shields.io/badge/REST_APIs-19231D?style=for-the-badge" alt="REST APIs" />
 
 </div>
 
@@ -72,93 +82,156 @@ Currently exploring **AI agents, intelligent workflows, and LLM-powered applicat
 
 ---
 
-<br/>
+<!-- ═══════════════════════════════════════════ -->
+<!--              CURRENT FOCUS                  -->
+<!-- ═══════════════════════════════════════════ -->
 
 <div align="center">
 
-### Currently exploring
+<br/>
 
-<sub>WHAT I'M LEARNING, BUILDING AND EXPERIMENTING WITH</sub>
+<img src="https://img.shields.io/badge/02-35483B?style=flat-square" alt="02" />
+
+## Currently Exploring
+
+<sub>WHERE MY CURIOSITY IS TAKING ME</sub>
 
 <br/>
 <br/>
 
 <table>
 <tr>
-<td width="33%" align="center">
+
+<td width="33%" align="center" valign="top">
 
 <br/>
 
-**01 &nbsp; / &nbsp; AI Agents**
+<img src="https://img.shields.io/badge/01-293B30?style=flat-square" alt="01" />
+
+### AI Agents
+
+Building intelligent applications that can use tools and complete multi-step tasks.
 
 <br/>
 
-Building applications that can reason, use tools and complete tasks.
-
-<br/>
-<br/>
-
-</td>
-<td width="33%" align="center">
-
-<br/>
-
-**02 &nbsp; / &nbsp; Automation**
-
-<br/>
-
-Connecting tools and APIs to simplify repetitive workflows.
+`Agents` `Tool Calling`
 
 <br/>
 <br/>
 
 </td>
-<td width="33%" align="center">
+
+<td width="33%" align="center" valign="top">
 
 <br/>
 
-**03 &nbsp; / &nbsp; LLMs**
+<img src="https://img.shields.io/badge/02-293B30?style=flat-square" alt="02" />
+
+### Automation
+
+Connecting applications and APIs to simplify repetitive tasks and workflows.
 
 <br/>
 
-Exploring language models, prompting and context-aware applications.
+`Python` `n8n` `APIs`
 
 <br/>
 <br/>
 
 </td>
+
+<td width="33%" align="center" valign="top">
+
+<br/>
+
+<img src="https://img.shields.io/badge/03-293B30?style=flat-square" alt="03" />
+
+### Language Models
+
+Exploring how language models understand context and generate useful responses.
+
+<br/>
+
+`LLMs` `Prompting`
+
+<br/>
+<br/>
+
+</td>
+
 </tr>
 </table>
 
 </div>
 
 <br/>
+
+---
+
+<!-- ═══════════════════════════════════════════ -->
+<!--              GITHUB ACTIVITY                -->
+<!-- ═══════════════════════════════════════════ -->
+
+<div align="center">
+
+<br/>
+
+<img src="https://img.shields.io/badge/03-35483B?style=flat-square" alt="03" />
+
+## GitHub Activity
+
+<sub>LEARNING, BUILDING AND IMPROVING</sub>
+
+<br/>
+<br/>
+
+<img
+src="https://github-readme-activity-graph.vercel.app/graph?username=eishawaseem&bg_color=0D1117&color=9DB7A0&line=76977C&point=D3DFCE&area=true&area_color=35483B&hide_border=true&hide_title=true&radius=8"
+width="100%"
+alt="Eisha Waseem GitHub contribution activity"
+/>
+
+</div>
+
 <br/>
 
 ---
 
-<br/>
+<!-- ═══════════════════════════════════════════ -->
+<!--                 CONNECT                     -->
+<!-- ═══════════════════════════════════════════ -->
 
 <div align="center">
 
-### Let's connect.
+<br/>
 
-I'm always open to exchanging ideas, learning from others  
-and collaborating on interesting AI and automation projects.
+<img src="https://img.shields.io/badge/04-35483B?style=flat-square" alt="04" />
+
+## Let's Connect.
+
+I'm always happy to exchange ideas, learn from others and  
+collaborate on interesting projects in AI and automation.
 
 <br/>
 
 <a href="https://www.linkedin.com/in/eishawaseem/">
-  <img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-35483B?style=for-the-badge&logoColor=FFFFFF" alt="Connect on LinkedIn" />
+<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-35483B?style=for-the-badge&labelColor=35483B" alt="Connect with Eisha on LinkedIn" />
 </a>
 
 <br/>
 <br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=14&duration=3500&pause=4000&color=91A895&center=true&vCenter=true&width=600&height=40&repeat=false&lines=Always+curious.+Always+building." width="70%" alt="Always curious. Always building." />
+
 <br/>
 
-<sub>Always curious. Always learning. Always building.</sub>
+<sub>EISHA WASEEM &nbsp; ✦ &nbsp; AI & AUTOMATION</sub>
 
 <br/>
 <br/>
 
 </div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!--                   END                       -->
+<!-- ═══════════════════════════════════════════ -->
