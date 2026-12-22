@@ -1,5 +1,11 @@
 
 <div align="center">
+  <img src="./assets/hero-banner.png" width="100%" alt="Eisha Waseem - AI Automation Engineer" />
+</div>
+
+<br/>
+
+<div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&color=91A895&center=true&vCenter=true&width=650&lines=Hello%2C+World!+%F0%9F%91%8B;Exploring+Artificial+Intelligence;Building+with+Python+%26+Automation;Turning+ideas+into+intelligent+solutions." alt="Typing SVG" />
 
