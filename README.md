@@ -1,18 +1,28 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1000&color=91A895&center=true&vCenter=true&width=600&lines=Hello%2C+World!+%F0%9F%91%8B;Exploring+AI+%26+Automation;Learning.+Building.+Experimenting." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&color=91A895&center=true&vCenter=true&width=650&lines=Hello%2C+World!+%F0%9F%91%8B;Exploring+Artificial+Intelligence;Building+with+Python+%26+Automation;Turning+ideas+into+intelligent+solutions." alt="Typing SVG" />
 
 # Eisha Waseem
 
-### Aspiring AI Automation Engineer
+### AI Automation Engineer in Progress
 
-Computer Science graduate exploring the intersection of **Artificial Intelligence, Python and Automation.**
+*Computer Science Graduate · AI Enthusiast · Creative Problem Solver*
 
-I'm learning by building practical projects, experimenting with APIs, and discovering ways to make technology solve real-world problems.
+<br/>
+
+I build practical tools at the intersection of **AI, Python and automation.**
+
+Currently exploring intelligent workflows, LLM-powered applications and ways to turn ideas into useful technology.
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-171A19?style=for-the-badge&logo=github&logoColor=91A895)](https://github.com/eishawaseem)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-26352D?style=for-the-badge&logo=linkedin&logoColor=91A895)](https://www.linkedin.com/in/eishawaseem/)
+
+<br/>
 
 </div>
 
 ---
 
-**Currently exploring:** Python · AI & LLMs · APIs · Workflow Automation
